@@ -10,7 +10,7 @@ We build technology that empowers our chapter, supports our members, and promote
 
 ## About
 
-The HITMS ACM Student Chapter is the official ACM student chapter at the **HITEC Institute of Medical Sciences & Technology (HITMS)**.
+The HITMS ACM Student Chapter is the official ACM student chapter at the **Hyderabad Institute For Technology & Management Sciences (HITMS)**.
 
 Our mission is to foster technical excellence by organizing workshops, seminars, competitions, hackathons, and collaborative projects while encouraging innovation, research, and professional growth among students.
 
